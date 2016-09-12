@@ -44,7 +44,8 @@
 
 
 [MMA11.0.0英文版 Win版](http://pan.baidu.com/s/1dFa8cal)
-[MMA11.0.0中文版 Win版，OSX版](http://pan.baidu.com/s/1bpHWzN5)  密码：nu4p  Win版MD5：39ba44a2556a9cabd5dbf9d552746c1d
+
+[MMA11.0.0中文版 Win版，OSX版](http://pan.baidu.com/s/1bpHWzN5)  密码：nu4p（Win版MD5：39ba44a2556a9cabd5dbf9d552746c1d）
 
 至于有版本收藏癖好的朋友，就自己去网上找了。
 
