@@ -45,9 +45,9 @@
 [MMA10.4.1中文版](http://pan.baidu.com/s/1o8NEPei)  密码: wx9u（前面已经说了，Linux版不存在）
 
 
-[MMA11.0.0英文版 Win版](http://pan.baidu.com/s/1dFa8cal)
+[MMA11.0.0英文版 Win版](http://pan.baidu.com/s/1dFa8cal)，[Linux版](https://pan.baidu.com/s/1c2idGBm)
 
-[MMA11.0.0中文版 Win版，OSX版](http://pan.baidu.com/s/1bpHWzN5)  密码：nu4p（Win版MD5：39ba44a2556a9cabd5dbf9d552746c1d）
+[MMA11.0.0中文版 Win版](http://pan.baidu.com/s/1o8lNeh8)  密码：94bs
 
 至于有版本收藏癖好的朋友，就自己去网上找了。
 
@@ -65,7 +65,7 @@
 
 **以下地址均未失效，只是百度盘暂时抽风，在地址栏上重新回车一次（不能直接刷新！）就能看到下载链了！**
 
-MMA11.0注册机在线版：http://steph.hanfucw.com/cgi-bin/mma?mid=（輸入MathID） （也就是说要在地址栏那里把自己的MathID补上。之后回车就会返回，前面的 Key 是 1234-4321-123456。还是不会用的就去用下面的离线版！）
+[MMA11.0注册机在线版](https://tiebamma.github.io/InstallTutorial/secret.html)（前面的 Key 是 1234-4321-123456。还是不会用的就去用下面的离线版！）
 
 [MMA11.0注册机](http://pan.baidu.com/s/1mi1zBBE) 密码: 6ihe（此注册机可以完全注册11.0中英文版。这个注册机是**不能直接双击打开**的！请在命令行下使用。也就是说，请打开命令行然后调用这个注册机。不明白什么叫“打开命令行然后调用这个注册机”的<strike>请乖乖用版本8的注册机多试几次</strike>请下载[这个批处理文件](http://pan.baidu.com/s/1mi2L4Bu)，用法已经写在文件名上了。还有，密码里的 ::1 也是密码的一部分！）（注意，以下没有强调是英文版注册机的地方指的全是指中文版注册机！）（此注册机生成的Key每回都是1234-4321-123456，不要大惊小怪！重要的是那个密码！）
 
